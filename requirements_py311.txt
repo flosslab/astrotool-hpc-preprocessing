@@ -1,0 +1,7 @@
+astropy>=6.1.7,<7
+numpy>=2.2
+vtk>=9.5
+argparse>=1.4.0
+mpi4py>=4.1
+jsonschema>=4.15.0
+psutil>=6

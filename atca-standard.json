@@ -1,0 +1,28 @@
+{
+  "jobid": "userATCA_1234567890",
+  "inputfile": "FITS/ATCA/atca.fits",
+  "outputbasefolder": "FITS/ATCA",
+  "ops":{
+    "jsonheader": {
+      "save": true
+    },
+    "vti": {
+      "savefullimage": false,
+      "saveplanes": true,
+      "saveplanespng": false
+    },
+    "isocontour3d": {
+      "save": true,
+      "autothreshold": true,
+      "autothresholdsteps": 100,
+      "autothresholdincludemin": false,
+      "autothresholdincludemax": true,
+      "fixedthresholds": false,
+      "fixedthresholdvalues": []
+    },
+    "momentmaps": {
+      "save": true,
+      "orders": [0,1,2,6,8,10]
+    }
+  }
+}

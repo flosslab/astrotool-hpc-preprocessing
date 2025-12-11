@@ -1,0 +1,102 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "jobid": {
+      "type": "string"
+    },
+    "inputfile": {
+      "type": "string"
+    },
+    "outputbasefolder": {
+      "type": "string"
+    },
+    "ops": {
+      "type": "object",
+      "properties": {
+        "jsonheader": {
+          "type": "object",
+          "properties": {
+            "save": {
+              "type": "boolean"
+            }
+          },
+          "required": ["save"]
+        },
+        "vti": {
+          "type": "object",
+          "properties": {
+            "savefullimage": {
+              "type": "boolean"
+            },
+            "saveplanes": {
+              "type": "boolean"
+            },
+            "saveplanespng": {
+              "type": "boolean"
+            }
+          },
+          "required": ["savefullimage", "saveplanes", "saveplanespng"]
+        },
+        "isocontour3d": {
+          "type": "object",
+          "properties": {
+            "save": {
+              "type": "boolean"
+            },
+            "autothreshold": {
+              "type": "boolean"
+            },
+            "autothresholdsteps": {
+              "type": "integer"
+            },
+            "autothresholdincludemin": {
+              "type": "boolean"
+            },
+            "autothresholdincludemax": {
+              "type": "boolean"
+            },
+            "fixedthresholds": {
+              "type": "boolean"
+            },
+            "fixedthresholdvalues": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "save", 
+            "autothreshold", 
+            "autothresholdsteps", 
+            "autothresholdincludemin", 
+            "autothresholdincludemax", 
+            "fixedthresholds", 
+            "fixedthresholdvalues"
+          ]
+        },
+        "momentmaps": {
+          "type": "object",
+          "properties": {
+            "save": {
+              "type": "boolean"
+            },
+            "orders": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "save",
+            "orders"
+          ]
+        }
+      },
+      "required": ["jsonheader", "vti", "isocontour3d", "momentmaps"]
+    }
+  },
+  "required": ["jobid", "inputfile", "outputbasefolder", "ops"]
+}
